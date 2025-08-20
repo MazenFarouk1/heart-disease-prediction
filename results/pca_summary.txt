@@ -1,0 +1,4 @@
+Number of components to retain 95% variance: 12
+Explained variance ratio per component:
+[0.2369 0.1231 0.0953 0.0843 0.0758 0.0679 0.0665 0.0598 0.0529 0.0433
+ 0.0353 0.0316]

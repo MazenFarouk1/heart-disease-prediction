@@ -1,0 +1,32 @@
+=== RandomForest Feature Importances ===
+thalach     0.127532
+cp          0.124639
+ca          0.117752
+thal        0.114876
+oldpeak     0.100619
+age         0.089359
+chol        0.081193
+trestbps    0.070480
+exang       0.062352
+slope       0.047018
+sex         0.033215
+restecg     0.019810
+fbs         0.011155
+
+=== RFE (LogReg) Selected Features ===
+['sex', 'cp', 'fbs', 'restecg', 'exang', 'oldpeak', 'ca', 'thal']
+
+=== Chi-Square Scores ===
+thal        44.877965
+exang       38.052613
+ca          28.038394
+oldpeak     11.382669
+slope       10.984336
+sex          7.432845
+cp           7.384879
+restecg      4.322448
+thalach      2.670638
+age          1.005896
+trestbps     0.532647
+fbs          0.164669
+chol         0.111079
